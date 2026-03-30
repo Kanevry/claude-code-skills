@@ -1,0 +1,38 @@
+# Rule Name (Always-on | Path-scoped)
+
+<!--
+  Always-on rules: No YAML frontmatter. Loaded in every session.
+  Path-scoped rules: Add YAML frontmatter with paths: globs.
+
+  Example for path-scoped:
+  ---
+  paths:
+    - src/components/**
+    - "**/*.tsx"
+  ---
+-->
+
+One-paragraph summary of what this rule enforces and why it matters.
+
+## Section Name (RULE-ID: Short Description)
+- **Bold keyword:** Explanation of the specific guidance.
+- **Another keyword:** Another point, with examples where helpful.
+
+## Another Section (RULE-ID: Short Description)
+- **Concrete guidance:** Rules should be actionable, not philosophical.
+- **Include examples** when the rule isn't obvious from the description alone.
+
+## Anti-Patterns
+- Describe the mistake, then explain why it's wrong — context helps agents apply rules to edge cases.
+- Each anti-pattern should map to a specific rule above.
+
+<!--
+  Tips for writing good rules:
+
+  1. Keep it under 80 lines. Agents read this on every session start.
+  2. Use rule IDs (e.g., PSA-001) for cross-referencing.
+  3. Bold the key phrase in each bullet — agents scan, not read.
+  4. Anti-patterns section catches the most common mistakes.
+  5. Be prescriptive: "Do X" beats "Consider doing X".
+  6. Test with real sessions: does the agent actually follow it?
+-->
