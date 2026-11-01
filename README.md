@@ -47,10 +47,10 @@ Copy the rule into your project's `.claude/rules/` directory:
 ```bash
 # Single rule
 curl -o .claude/rules/parallel-sessions.md \
-  https://raw.githubusercontent.com/goetzendorfer/claude-code-skills/main/rules/parallel-sessions.md
+  https://raw.githubusercontent.com/Kanevry/claude-code-skills/main/rules/parallel-sessions.md
 
 # Or clone and copy
-git clone https://github.com/goetzendorfer/claude-code-skills.git /tmp/claude-code-skills
+git clone https://github.com/Kanevry/claude-code-skills.git /tmp/claude-code-skills
 cp /tmp/claude-code-skills/rules/parallel-sessions.md .claude/rules/
 ```
 
